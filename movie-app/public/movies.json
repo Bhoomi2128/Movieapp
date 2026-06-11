@@ -1,0 +1,94 @@
+{
+  "movies": [
+    {
+      "Title": "Batman Begins",
+      "Year": "2005",
+      "imdbID": "tt0372784",
+      "Type": "movie",
+      "Poster": "https://upload.wikimedia.org/wikipedia/en/a/af/Batman_Begins_Poster.jpg",
+      "Rating": "8.2",
+      "Genre": "Action, Crime, Drama"
+    },
+    {
+      "Title": "The Dark Knight",
+      "Year": "2008",
+      "imdbID": "tt0468569",
+      "Type": "movie",
+      "Poster": "https://upload.wikimedia.org/wikipedia/sco/8/8a/Dark_Knight.jpg",
+      "Rating": "9.0",
+      "Genre": "Action, Crime, Drama"
+    },
+    {
+      "Title": "The Avengers",
+      "Year": "2012",
+      "imdbID": "tt0848228",
+      "Type": "movie",
+      "Poster": "https://upload.wikimedia.org/wikipedia/en/8/8a/The_Avengers_%282012_film%29_poster.jpg",
+      "Rating": "8.0",
+      "Genre": "Action, Sci-Fi, Marvel"
+    },
+    {
+      "Title": "Iron Man",
+      "Year": "2008",
+      "imdbID": "tt0371746",
+      "Type": "movie",
+      "Poster": "https://upload.wikimedia.org/wikipedia/en/0/02/Iron_Man_%282008_film%29_poster.jpg",
+      "Rating": "7.9",
+      "Genre": "Action, Sci-Fi, Marvel"
+    },
+    {
+      "Title": "Spider-Man: No Way Home",
+      "Year": "2021",
+      "imdbID": "tt10872600",
+      "Type": "movie",
+      "Poster": "https://upload.wikimedia.org/wikipedia/en/0/00/Spider-Man_No_Way_Home_poster.jpg",
+      "Rating": "8.2",
+      "Genre": "Action, Adventure, Marvel"
+    },
+    {
+      "Title": "The Conjuring",
+      "Year": "2013",
+      "imdbID": "tt1457767",
+      "Type": "movie",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMTM3NjA1NDMyMV5BMl5BanBnXkFtZTcwMDQzNDMzOQ@@._V1_.jpg",
+      "Rating": "7.5",
+      "Genre": "Horror, Mystery, Thriller"
+    },
+    {
+      "Title": "It",
+      "Year": "2017",
+      "imdbID": "tt1396484",
+      "Type": "movie",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BZGZmOTZjNzUtOTE4OS00OGM3LWJiNGEtZjk4Yzg2M2Q1YzYxXkEyXkFqcGc@._V1_.jpg",
+      "Rating": "7.3",
+      "Genre": "Horror, Fantasy"
+    },
+    {
+      "Title": "Scream",
+      "Year": "1996",
+      "imdbID": "tt0117568",
+      "Type": "movie",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BN2NkYTYzOGUtMzk1Yy00YmI0LWIzODEtMjQ0MWU0NWI4ODdlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "Rating": "7.4",
+      "Genre": "Horror, Mystery"
+    },
+    {
+      "Title": "Inception",
+      "Year": "2010",
+      "imdbID": "tt1375666",
+      "Type": "movie",
+      "Poster": "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg",
+      "Rating": "8.8",
+      "Genre": "Action, Sci-Fi"
+    },
+    {
+      "Title": "Interstellar",
+      "Year": "2014",
+      "imdbID": "tt0816692",
+      "Type": "movie",
+      "Poster": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg",
+      "Rating": "8.7",
+      "Genre": "Adventure, Sci-Fi"
+    }
+  ]
+}

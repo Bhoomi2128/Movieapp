@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #cacaca;
+}
+
+.app-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+/* When results are shown, align to top to allow for scrolling */
+.app-wrapper.has-results {
+  align-items: flex-start;
+  padding-top: 50px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+}
+
+.title {
+  font-size: 4rem;
+  margin: 0 0 20px 0;
+  font-weight: bold;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  padding: 5px 10px;
+  width: 250px;
+  border: 1px solid #767676;
+  font-size: 1rem;
+  background: white;
+}
+
+.search-button {
+  padding: 5px 15px;
+  border: 1px solid #767676;
+  border-left: none; /* Make it look joined to the input */
+  background-color: #efefef;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.search-button:hover {
+  background-color: #e5e5e5;
+}
+
+.status {
+  margin-top: 20px;
+  font-size: 1.2rem;
+}
+
+.error {
+  color: #c00;
+}
+
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 50px;
+  padding-bottom: 50px;
+}
+
+.movie-card {
+  width: 240px;
+  margin: 15px;
+  background-color: #f9f9f9;
+  border: 1px solid #999;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.movie-poster {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.movie-info {
+  margin-top: 10px;
+}
+
+.movie-info h3 {
+  font-size: 1.1rem;
+  margin: 0 0 10px 0;
+  height: 2.6em;
+  overflow: hidden;
+}
+
+.movie-info p {
+  margin: 3px 0;
+  font-size: 0.9rem;
+}
+
+.movie-info strong {
+  font-weight: bold;
+}
